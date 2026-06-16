@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Middle Screen</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+    background:#ebe6ee;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.feed{
+    width:min(520px,90vw);
+    height:95vh;
+    background:#fff;
+    border-radius:18px;
+    display:flex;
+    flex-direction:column;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    border-bottom: 1px solid rgb(61, 36, 36);
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:22px 22px 16px;
+    border-bottom: 2px solid rgb(202, 193, 193);
+}
+
+.icons{
+    display:flex;
+    gap:18px;
+}
+
+.icons i{
+    font-size:20px;
+    color:#444;
+}
+
+.stories{
+    display:flex;
+    justify-content:space-evenly;
+    padding:8px 12px 10px;
+    border-bottom: 2px solid rgb(202, 193, 193);
+}
+
+.st{
+    height:60px;
+    width: 50px;
+    border-bottom: 6px solid rgb(133, 112, 112);
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.story{
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    background:linear-gradient(135deg, #ffb0c9, #ff73c4, #c86eff);
+}
+
+.post-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:5px 18px 12px;
+}
+
+.left{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.avatar{
+    width:34px;
+    height:34px;
+    border-radius:50%;
+    background:#f6bfd0;
+}
+
+.name{
+    width:70px;
+    height:8px;
+    background:#9a8787;
+}
+
+.image{
+    height: 200px;
+    width: 100%;
+    background:linear-gradient( 135deg, #ffd8b3, #ffb3aa, #ff79c4, #cf70ff);
+}
+
+.actions{
+    display:flex;
+    justify-content:space-between;
+    padding:16px 18px;
+}
+
+.left-actions{
+    display:flex;
+    gap:16px;
+}
+
+.actions i{
+    font-size:22px;
+    color:#444;
+}
+
+.content{
+    padding:0 18px;
+}
+
+.line{
+    height:9px;
+    width:8%;
+    background:#756868;
+    margin-bottom:10px;
+}
+
+.short{
+    width:20%;
+}
+
+.comment{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:12px 18px 18px;
+}
+
+.cn{
+    height: 6px;
+    width: 80px;
+    background:#c4b4b4;
+    margin-left: 18px;
+
+}
+
+.small-avatar{
+    width:28px;
+    height:28px;
+    border-radius:50%;
+    background:#f6bfd0;
+}
+
+.input{
+    height:8px;
+    width: 100px;
+    background:#beb5b5;
+}
+
+#in{
+    width: 40px;
+    background:#635454;
+}
+
+#im{
+    height: 100px;
+}
+
+.nav{
+    border-top:1px solid #eee;
+    display:flex;
+    justify-content:space-around;
+    padding:18px 0;
+}
+
+.nav i{
+    font-size:21px;
+    color:#444;
+}
+</style>
+</head>
+<body>
+    <div class="feed">
+        <div class="header">
+          
+                <i class="fa-solid fa-camera"></i>
+                <div class="icons">
+                    <i class="fa-solid fa-image"></i>
+                    <i class="far fa-paper-plane"></i>
+                </div>
+        </div>
+
+    <div class="stories">
+        <div class="st"><div class="story" style="display: flex; justify-content: center; align-items: center; color: #714e63;"><i class="fa-solid fa-user"></i></div></div>
+        <div class="st"><div class="story" style="border: 4px solid rgb(196, 87, 200);"></div></div>
+        <div class="st"><div class="story" style="border: 4px solid rgb(196, 87, 200);"></div></div>
+        <div class="st"><div class="story" style="border: 4px solid rgb(196, 87, 200);"></div></div>
+        <div class="st"><div class="story" style="border: 4px solid rgb(196, 87, 200);"></div></div>
+    </div>
+
+    <div class="post-top">
+        <div class="left">
+            <div class="avatar" style="display: flex; justify-content: center; align-items: center; color: #714e63;"><i class="fa-solid fa-user"></i></div>
+            <div class="name"></div>
+        </div>
+        <i class="fas fa-ellipsis-h"></i>
+
+    </div>
+    <div class="image"></div>
+    <div class="actions">
+        <div class="left-actions">
+            <i class="far fa-heart"></i>
+            <i class="far fa-comment"></i>
+            <i class="far fa-paper-plane"></i>
+        </div>
+
+        <i class="far fa-bookmark"></i>
+
+    </div>
+
+    <div class="content">
+        <div class="line"></div>
+        <div class="line short"></div>
+    </div>
+
+    <div class="comment">
+        <div class="small-avatar" style="display: flex; justify-content: center; align-items: center; color: #714e63;"><i class="fa-solid fa-user"></i></div>
+        <div class="input"></div>
+    </div>
+
+    <div class="cn"></div>
+
+    <div class="comment">
+        <div class="small-avatar"  style="display: flex; justify-content: center; align-items: center; color: #714e63;"><i class="fa-solid fa-user"></i></div>
+        <div class="input" id="in"></div>
+        <i class="fas fa-ellipsis-h" style="width: 400px; display: flex; justify-content: end;"></i>
+    </div>
+
+    <div class="image" id="im"></div>
+
+    <div class="nav">
+        <i class="fas fa-home"></i>
+        <i class="fas fa-search"></i>
+        <i class="far fa-square-plus"></i>
+        <i class="far fa-heart"></i>
+        <i class="fas fa-user"></i>
+    </div>
+</div>
+</body>
+</html>
